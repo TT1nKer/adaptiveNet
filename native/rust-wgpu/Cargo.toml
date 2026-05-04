@@ -9,6 +9,46 @@ license = "MIT"
 name = "ising"
 path = "src/bin/ising.rs"
 
+[[bin]]
+name = "gray-scott"
+path = "src/bin/gray-scott.rs"
+
+[[bin]]
+name = "brusselator"
+path = "src/bin/brusselator.rs"
+
+[[bin]]
+name = "hopfield"
+path = "src/bin/hopfield.rs"
+
+[[bin]]
+name = "hopfield-modern"
+path = "src/bin/hopfield-modern.rs"
+
+[[bin]]
+name = "nakao"
+path = "src/bin/nakao.rs"
+
+[[bin]]
+name = "lif"
+path = "src/bin/lif.rs"
+
+[[bin]]
+name = "avalanches"
+path = "src/bin/avalanches.rs"
+
+[[bin]]
+name = "adaptive-sis"
+path = "src/bin/adaptive-sis.rs"
+
+[[bin]]
+name = "voter"
+path = "src/bin/voter.rs"
+
+[[bin]]
+name = "pacheco-2006"
+path = "src/bin/pacheco-2006.rs"
+
 [dependencies]
 wgpu = "23"
 pollster = "0.4"

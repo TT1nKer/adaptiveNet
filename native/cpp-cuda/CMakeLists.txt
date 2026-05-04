@@ -16,9 +16,22 @@ if(NOT CMAKE_BUILD_TYPE)
   set(CMAKE_BUILD_TYPE Release)
 endif()
 
-add_executable(ising src/main.cu)
+function(adaptivenet_demo name source)
+  add_executable(${name} ${source})
+  target_compile_options(${name} PRIVATE
+    $<$<COMPILE_LANGUAGE:CUDA>:-O3 --use_fast_math>
+    $<$<COMPILE_LANGUAGE:CXX>:-O3 -Wall -Wextra>
+  )
+endfunction()
 
-target_compile_options(ising PRIVATE
-  $<$<COMPILE_LANGUAGE:CUDA>:-O3 --use_fast_math>
-  $<$<COMPILE_LANGUAGE:CXX>:-O3 -Wall -Wextra>
-)
+adaptivenet_demo(ising       src/main.cu)
+adaptivenet_demo(gray-scott  src/gray-scott.cu)
+adaptivenet_demo(brusselator src/brusselator.cu)
+adaptivenet_demo(hopfield        src/hopfield.cu)
+adaptivenet_demo(hopfield-modern src/hopfield-modern.cu)
+adaptivenet_demo(nakao           src/nakao.cu)
+adaptivenet_demo(lif             src/lif.cu)
+adaptivenet_demo(avalanches      src/avalanches.cu)
+adaptivenet_demo(adaptive-sis    src/adaptive-sis.cu)
+adaptivenet_demo(voter           src/voter.cu)
+adaptivenet_demo(pacheco-2006    src/pacheco-2006.cu)
