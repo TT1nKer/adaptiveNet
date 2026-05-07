@@ -35,9 +35,11 @@ if [ ! -d "$CUDA_BIN" ]; then
   exit 1
 fi
 
-# Strip header lines (anything starting with '#') and report-only diagnostic
-# lines so the per-step trajectory is what gets compared.
-strip_meta() { grep -v '^#'; }
+# Strip header lines (anything starting with '#') and normalise NaN casing
+# (Rust f32 Display emits "NaN", C printf emits "nan" — same value, different
+# string). `|| true` keeps grep's "no match" exit-1 from killing the script
+# under set -e for tests where no body lines are produced.
+strip_meta() { grep -v '^#' | sed 's/NaN/nan/g' || true; }
 
 failed=0
 total=0
@@ -84,11 +86,11 @@ run_pair gray-scott   --size 64 --steps 500 --diag 100 --seed 1
 run_pair brusselator  --size 64 --steps 500 --diag 100 --seed 1
 run_pair hopfield     -N 256 -P 8 --noise 0.30 --steps 10 --seed 1
 run_pair hopfield-modern -N 256 -P 50 --beta 10 --noise 0.30 --steps 10 --seed 1
-run_pair nakao        -N 100 -m 3 --steps 500 --diag 100 --seed 1
+run_pair nakao        -N 100 -m 3 --du 0.05 --dv 3.0 --steps 500 --diag 100 --seed 1
 run_pair lif          --size 64 --steps 200 --diag 50 --seed 1
 
 # CPU-only demos (in both runtimes for completeness)
-run_pair avalanches   --size 64 --eps 0.04 --drives 1000 --seed 1
+run_pair avalanches   --size 32 --eps 0.04 --drives 5000 --seed 1
 run_pair adaptive-sis -N 200 -k 6 --steps 50 --diag 10 --seed 1
 run_pair voter        -N 200 -k 4 -g 10 --phi 0.04 --steps 30 --diag 5 --seed 1
 run_pair pacheco-2006 -N 30 --steps 5 --diag 1 --seed 1

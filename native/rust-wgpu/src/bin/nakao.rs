@@ -278,7 +278,8 @@ async fn run(args: Args) {
             }
             let nf = n as f64;
             let mean_u = s_u / nf;
-            let var_u = (s_uu / nf - mean_u * mean_u).max(0.0);
+            let var_raw = s_uu / nf - mean_u * mean_u;
+            let var_u = if var_raw < 0.0 { 0.0 } else { var_raw };
             println!("{}\t{:.6}\t{:.6}", step, mean_u, var_u.sqrt());
             drop(view); read_buf.unmap();
         }

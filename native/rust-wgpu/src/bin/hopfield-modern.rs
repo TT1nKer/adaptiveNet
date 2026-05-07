@@ -169,9 +169,70 @@ async fn run(args: Args) {
         label: Some("hopfield-modern-wgsl"),
         source: wgpu::ShaderSource::Wgsl(include_str!("../shaders/hopfield-modern.wgsl").into()),
     });
+
+    let bgl = device.create_bind_group_layout(&wgpu::BindGroupLayoutDescriptor {
+        label: Some("hopfield-modern-bgl"),
+        entries: &[
+            wgpu::BindGroupLayoutEntry {
+                binding: 0,
+                visibility: wgpu::ShaderStages::COMPUTE,
+                ty: wgpu::BindingType::Buffer {
+                    ty: wgpu::BufferBindingType::Storage { read_only: true },
+                    has_dynamic_offset: false,
+                    min_binding_size: None,
+                },
+                count: None,
+            },
+            wgpu::BindGroupLayoutEntry {
+                binding: 1,
+                visibility: wgpu::ShaderStages::COMPUTE,
+                ty: wgpu::BindingType::Buffer {
+                    ty: wgpu::BufferBindingType::Storage { read_only: true },
+                    has_dynamic_offset: false,
+                    min_binding_size: None,
+                },
+                count: None,
+            },
+            wgpu::BindGroupLayoutEntry {
+                binding: 2,
+                visibility: wgpu::ShaderStages::COMPUTE,
+                ty: wgpu::BindingType::Buffer {
+                    ty: wgpu::BufferBindingType::Storage { read_only: false },
+                    has_dynamic_offset: false,
+                    min_binding_size: None,
+                },
+                count: None,
+            },
+            wgpu::BindGroupLayoutEntry {
+                binding: 3,
+                visibility: wgpu::ShaderStages::COMPUTE,
+                ty: wgpu::BindingType::Buffer {
+                    ty: wgpu::BufferBindingType::Storage { read_only: false },
+                    has_dynamic_offset: false,
+                    min_binding_size: None,
+                },
+                count: None,
+            },
+            wgpu::BindGroupLayoutEntry {
+                binding: 4,
+                visibility: wgpu::ShaderStages::COMPUTE,
+                ty: wgpu::BindingType::Buffer {
+                    ty: wgpu::BufferBindingType::Uniform,
+                    has_dynamic_offset: false,
+                    min_binding_size: None,
+                },
+                count: None,
+            },
+        ],
+    });
+    let pipeline_layout = device.create_pipeline_layout(&wgpu::PipelineLayoutDescriptor {
+        label: Some("hopfield-modern-pl"),
+        bind_group_layouts: &[&bgl],
+        push_constant_ranges: &[],
+    });
     let pipe_overlap = device.create_compute_pipeline(&wgpu::ComputePipelineDescriptor {
         label: Some("overlap"),
-        layout: None,
+        layout: Some(&pipeline_layout),
         module: &shader,
         entry_point: Some("overlap"),
         compilation_options: Default::default(),
@@ -179,19 +240,17 @@ async fn run(args: Args) {
     });
     let pipe_combine = device.create_compute_pipeline(&wgpu::ComputePipelineDescriptor {
         label: Some("combine"),
-        layout: None,
+        layout: Some(&pipeline_layout),
         module: &shader,
         entry_point: Some("combine"),
         compilation_options: Default::default(),
         cache: None,
     });
 
-    // Both pipelines share the same bind-group layout structure; use the
-    // overlap pipeline's layout for both since they have identical bindings.
-    let make_bg = |xi: &wgpu::Buffer, xo: &wgpu::Buffer, pipeline: &wgpu::ComputePipeline| -> wgpu::BindGroup {
+    let make_bg = |xi: &wgpu::Buffer, xo: &wgpu::Buffer| -> wgpu::BindGroup {
         device.create_bind_group(&wgpu::BindGroupDescriptor {
             label: Some("hopfield-modern-bg"),
-            layout: &pipeline.get_bind_group_layout(0),
+            layout: &bgl,
             entries: &[
                 wgpu::BindGroupEntry { binding: 0, resource: pat_buf.as_entire_binding() },
                 wgpu::BindGroupEntry { binding: 1, resource: xi.as_entire_binding() },
@@ -201,10 +260,8 @@ async fn run(args: Args) {
             ],
         })
     };
-    let bg_overlap_a = make_bg(&x_a, &x_b, &pipe_overlap);
-    let bg_combine_a = make_bg(&x_a, &x_b, &pipe_combine);
-    let bg_overlap_b = make_bg(&x_b, &x_a, &pipe_overlap);
-    let bg_combine_b = make_bg(&x_b, &x_a, &pipe_combine);
+    let bg_a = make_bg(&x_a, &x_b);
+    let bg_b = make_bg(&x_b, &x_a);
 
     let params = Params { n: args.n, p: args.p, beta: args.beta, _pad: 0 };
     queue.write_buffer(&params_buf, 0, bytemuck::bytes_of(&params));
@@ -238,19 +295,15 @@ async fn run(args: Args) {
 
     let t_start = Instant::now();
     for step in 0..args.steps {
-        let (bg_o, bg_c, latest) = if step & 1 == 0 {
-            (&bg_overlap_a, &bg_combine_a, &x_b)
-        } else {
-            (&bg_overlap_b, &bg_combine_b, &x_a)
-        };
+        let (bg, latest) = if step & 1 == 0 { (&bg_a, &x_b) } else { (&bg_b, &x_a) };
         let mut encoder = device.create_command_encoder(&Default::default());
         {
             let mut pass = encoder.begin_compute_pass(&Default::default());
             pass.set_pipeline(&pipe_overlap);
-            pass.set_bind_group(0, bg_o, &[]);
+            pass.set_bind_group(0, bg, &[]);
             pass.dispatch_workgroups(args.p, 1, 1);
             pass.set_pipeline(&pipe_combine);
-            pass.set_bind_group(0, bg_c, &[]);
+            pass.set_bind_group(0, bg, &[]);
             pass.dispatch_workgroups(combine_workgroups, 1, 1);
         }
         queue.submit(Some(encoder.finish()));
