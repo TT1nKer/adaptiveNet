@@ -48,8 +48,14 @@ or WGPU backend other than Vulkan has been hardware-tested.
   [CUDA](results/physics-cuda-2026-11-10.json),
   [WGPU](results/physics-wgpu-2026-11-10.json).
 
-A clean-checkout reproduction is required before publishing this release;
-the final release record below records its outcome.
+Clean checkout **125472077e56b5b7889f8234ebeebfb3c102e114** passed the web
+suite/typecheck/build, a fresh native CPU/GPU build, complete trace suite,
+large-grid final-state comparisons (256², 1024², 4096²), phase sanity, shader
+validation, formatting, and Clippy. The working tree remained clean. Download
+caches were warm; build directories were new. See the
+[command/output record](results/clean-checkout-2026-11-10.txt).
+The final evidence commit changes documentation and result records only;
+the measured source files are identified individually in the benchmark JSON.
 
 ## Performance method and findings
 
@@ -80,11 +86,11 @@ Wall-time medians in milliseconds from the recorded scan:
 
 | Side | CUDA baseline | CUDA compact | WGPU 1 sweep/submit | WGPU ≤64 sweeps/submit |
 |---:|---:|---:|---:|---:|
-| 64 | 0.946 | 0.765 | 7.640 | 9.178 |
-| 256 | 1.543 | 1.288 | 11.788 | 7.902 |
-| 1024 | 40.484 | 36.871 | 50.276 | 50.736 |
-| 2048 | 154.188 | 149.384 | 177.482 | 166.687 |
-| 4096 | 639.893 | 605.933 | 828.348 | 653.098 |
+| 64 | 1.761 | 1.744 | 10.130 | 8.204 |
+| 256 | 2.462 | 2.143 | 11.889 | 10.416 |
+| 1024 | 42.842 | 41.308 | 64.979 | 58.304 |
+| 2048 | 168.558 | 164.729 | 227.831 | 216.002 |
+| 4096 | 695.515 | 653.492 | 869.193 | 851.180 |
 
 The full record includes all samples, min/max can be much wider than these
 medians, and long outliers are retained. Multiple exploratory scans reversed

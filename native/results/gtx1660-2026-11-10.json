@@ -1,5 +1,5 @@
 {
-  "date_utc": "2026-11-10T18:49:38.079896+00:00",
+  "date_utc": "2026-11-10T18:58:17.161017+00:00",
   "revision": {
     "command": [
       "git",
@@ -7,7 +7,7 @@
       "HEAD"
     ],
     "returncode": 0,
-    "stdout": "0d90fb8cf5b4de4e1a632835aa7cf88fb155868d\n",
+    "stdout": "125472077e56b5b7889f8234ebeebfb3c102e114\n",
     "stderr": ""
   },
   "working_tree": {
@@ -17,7 +17,7 @@
       "--short"
     ],
     "returncode": 0,
-    "stdout": " M .github/workflows/deploy.yml\n M .gitignore\n M CITATION.cff\n M README.md\n M SPEC.md\n M native/README.md\n M native/cpp-cuda/CMakeLists.txt\n M native/cpp-cuda/README.md\n M native/cpp-cuda/src/main.cu\n M native/cross-validate.sh\n M native/rust-wgpu/.gitignore\n M native/rust-wgpu/Cargo.toml\n M native/rust-wgpu/README.md\n M native/rust-wgpu/src/bin/ising.rs\n M native/rust-wgpu/src/shaders/ising.wgsl\n M package.json\n?? .github/workflows/validate.yml\n?? CHANGELOG.md\n?? native/ISING.md\n?? native/benchmark.py\n?? native/check.sh\n?? native/common/\n?? native/cpu/\n?? native/results/\n?? native/rust-wgpu/Cargo.lock\n?? native/rust-wgpu/src/lib.rs\n?? native/tests/\n",
+    "stdout": "",
     "stderr": ""
   },
   "platform": "Linux-7.2.11-arch1-1-x86_64-with-glibc2.44",
@@ -29,7 +29,7 @@
         "lscpu"
       ],
       "returncode": 0,
-      "stdout": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           39 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  8\nOn-line CPU(s) list:                     0-7\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Core(TM) i7-9700 CPU @ 3.00GHz\nCPU family:                              6\nModel:                                   158\nThread(s) per core:                      1\nCore(s) per socket:                      8\nSocket(s):                               1\nStepping:                                13\nMicrocode version:                       0x104\nCPU(s) scaling MHz:                      68%\nCPU max MHz:                             4700.0000\nCPU min MHz:                             800.0000\nBogoMIPS:                                6000.00\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi md_clear flush_l1d arch_capabilities\nVirtualization:                          VT-x\nL1d cache:                               256 KiB (8 instances)\nL1i cache:                               256 KiB (8 instances)\nL2 cache:                                2 MiB (8 instances)\nL3 cache:                                12 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-7\nVulnerability Gather data sampling:      Mitigation; Microcode\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Mitigation; Aligned branch/return thunks\nVulnerability Itlb multihit:             KVM: Mitigation: Split huge pages\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT disabled\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Mitigation; Enhanced IBRS\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop\nVulnerability Srbds:                     Mitigation; Microcode\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Mitigation; TSX disabled\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace\n",
+      "stdout": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           39 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  8\nOn-line CPU(s) list:                     0-7\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Core(TM) i7-9700 CPU @ 3.00GHz\nCPU family:                              6\nModel:                                   158\nThread(s) per core:                      1\nCore(s) per socket:                      8\nSocket(s):                               1\nStepping:                                13\nMicrocode version:                       0x104\nCPU(s) scaling MHz:                      94%\nCPU max MHz:                             4700.0000\nCPU min MHz:                             800.0000\nBogoMIPS:                                6000.00\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi md_clear flush_l1d arch_capabilities\nVirtualization:                          VT-x\nL1d cache:                               256 KiB (8 instances)\nL1i cache:                               256 KiB (8 instances)\nL2 cache:                                2 MiB (8 instances)\nL3 cache:                                12 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-7\nVulnerability Gather data sampling:      Mitigation; Microcode\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Mitigation; Aligned branch/return thunks\nVulnerability Itlb multihit:             KVM: Mitigation: Split huge pages\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT disabled\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Mitigation; Enhanced IBRS\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop\nVulnerability Srbds:                     Mitigation; Microcode\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Mitigation; TSX disabled\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace\n",
       "stderr": ""
     },
     {
@@ -37,7 +37,7 @@
         "nvidia-smi"
       ],
       "returncode": 0,
-      "stdout": "Tue Nov 10 13:49:38 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 615.78.08              KMD Version: 615.78.08     CUDA UMD Version: 13.4     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce GTX 1660        On  |   00000000:01:00.0  On |                  N/A |\n| 56%   56C    P0             50W /  130W |    3194MiB /   6144MiB |     62%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A             652      G   /usr/lib/Xorg                            37MiB |\n|    0   N/A  N/A            1727    C+G   /usr/bin/kwin_wayland                   159MiB |\n|    0   N/A  N/A            1738    C+G   /usr/bin/plasmashell                    237MiB |\n|    0   N/A  N/A            1835      G   /usr/bin/Xwayland                         6MiB |\n|    0   N/A  N/A            2181      G   /usr/lib/firefox/firefox                 59MiB |\n|    0   N/A  N/A            2272      G   /usr/lib/xdg-desktop-portal-kde           2MiB |\n|    0   N/A  N/A            2461    C+G   ...rack-uuid=3190708988185955192        187MiB |\n|    0   N/A  N/A            5213      G   ...rack-uuid=3190708988185955192        157MiB |\n|    0   N/A  N/A           16523      G   ...share/Steam/ubuntu12_32/steam          3MiB |\n|    0   N/A  N/A           16741      G   ./steamwebhelper                         34MiB |\n|    0   N/A  N/A           16770      G   ...am/ubuntu12_64/steamwebhelper        172MiB |\n|    0   N/A  N/A          280487      G   C:\\windows\\system32\\explorer.exe          1MiB |\n|    0   N/A  N/A          280541    C+G   S:\\common\\P5R\\P5R.exe                  1710MiB |\n|    0   N/A  N/A          422797      G   /usr/bin/filelight                       34MiB |\n+-----------------------------------------------------------------------------------------+\n",
+      "stdout": "Tue Nov 10 13:58:17 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 615.78.08              KMD Version: 615.78.08     CUDA UMD Version: 13.4     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce GTX 1660        On  |   00000000:01:00.0  On |                  N/A |\n| 53%   56C    P0             58W /  130W |    3207MiB /   6144MiB |     65%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A             652      G   /usr/lib/Xorg                            37MiB |\n|    0   N/A  N/A            1727    C+G   /usr/bin/kwin_wayland                   159MiB |\n|    0   N/A  N/A            1738    C+G   /usr/bin/plasmashell                    237MiB |\n|    0   N/A  N/A            1835      G   /usr/bin/Xwayland                         6MiB |\n|    0   N/A  N/A            2181      G   /usr/lib/firefox/firefox                 53MiB |\n|    0   N/A  N/A            2272      G   /usr/lib/xdg-desktop-portal-kde           2MiB |\n|    0   N/A  N/A            2461    C+G   ...rack-uuid=3190708988185955192        187MiB |\n|    0   N/A  N/A            5213      G   ...rack-uuid=3190708988185955192        149MiB |\n|    0   N/A  N/A           16523      G   ...share/Steam/ubuntu12_32/steam          3MiB |\n|    0   N/A  N/A           16741      G   ./steamwebhelper                         34MiB |\n|    0   N/A  N/A           16770      G   ...am/ubuntu12_64/steamwebhelper        199MiB |\n|    0   N/A  N/A          280487      G   C:\\windows\\system32\\explorer.exe          1MiB |\n|    0   N/A  N/A          280541    C+G   S:\\common\\P5R\\P5R.exe                  1710MiB |\n|    0   N/A  N/A          422797      G   /usr/bin/filelight                       34MiB |\n+-----------------------------------------------------------------------------------------+\n",
       "stderr": ""
     },
     {
@@ -47,7 +47,7 @@
         "--format=csv"
       ],
       "returncode": 0,
-      "stdout": "name, driver_version, pstate, temperature.gpu, utilization.gpu [%], memory.used [MiB], clocks.current.sm [MHz], clocks.current.memory [MHz], power.draw [W]\nNVIDIA GeForce GTX 1660, 615.78.08, P0, 56, 62 %, 3194 MiB, 1965 MHz, 4001 MHz, 50.39 W\n",
+      "stdout": "name, driver_version, pstate, temperature.gpu, utilization.gpu [%], memory.used [MiB], clocks.current.sm [MHz], clocks.current.memory [MHz], power.draw [W]\nNVIDIA GeForce GTX 1660, 615.78.08, P0, 56, 65 %, 3207 MiB, 1965 MHz, 4001 MHz, 58.45 W\n",
       "stderr": ""
     },
     {
@@ -116,9 +116,9 @@
   ],
   "source_sha256": {
     "native/benchmark.py": "e862f5224ddfcee00ee40d1c12b8d5b09c3e4792256235f5b532ee4c51286848",
-    "native/check.sh": "33f7716a896c7b446d43afc7b4d2b0a5ceef216fa1840e0b84134b4d0d9f1e5b",
-    "native/common/ising.hpp": "431866aa4f740910b96120aff3320e2873755c0f503101213cca73f95e3f6fff",
-    "native/cpp-cuda/src/main.cu": "c92b39d13a683190684df13d129f9a644a2c2cef2602fa024f69e3d00f358afb",
+    "native/check.sh": "4db0f0a8903fe5d4de6805fdf2681eac26b64391f0d334e186efe333b0a9f132",
+    "native/common/ising.hpp": "0861ef59d5528d8b59b72b4e01a3d421531c22bdcbfea250613271c1cdcb4467",
+    "native/cpp-cuda/src/main.cu": "656074fc6417c1e146ca886b18f0a2232e6717335339bf4a6eb0f89600c1536c",
     "native/cpu/ising.cpp": "456db5d0c951bb5bb870f38c4545703f0d7e4330424042393b0696b2f6d3001b",
     "native/cross-validate.sh": "961d3a67be560115a78114e74abcbe00375e6307599d6032dff3d90e87d9b900",
     "native/rust-wgpu/Cargo.lock": "f5f48b3624a4ce769f1ee399a9065a19974560a5e76997d059f2d47d67e276a3",
@@ -126,6 +126,7 @@
     "native/rust-wgpu/src/bin/ising.rs": "32e9973aa81c404524a4d7c8814e26de8013ffac435577567c0f6e13e8296d67",
     "native/rust-wgpu/src/lib.rs": "30692791e83c161592353ffde8843c662468098d14e3ee86f6d44002365360b8",
     "native/rust-wgpu/src/shaders/ising.wgsl": "0b4effc0668c3870e1d7dc101b856f1836f3fcbb53f9d3c4d7b18cb98f1334fc",
+    "native/tests/large.py": "5672e9ce2089c0c3a01b6a9922796c26c5a0d0455deb0c78fc3503e8c8dc35ab",
     "native/tests/physics.py": "92c305be8cfd6f2d495885f34c4993c78e38faa29e73e5319d855ef955b1db93",
     "native/tests/reference.py": "cc18599c701a9922661d5b922ee5b4730fe31942acc3547156b0a295cce2bb2a",
     "native/tests/validate.py": "7e8c84e3ceb1d5c66affa1b77ab5cb675eb8f5a391afb3dd23579a83bd7cfe26"
@@ -134,7 +135,7 @@
     {
       "label": "cuda-baseline",
       "command": [
-        "/tmp/adaptiveNet-build/cuda/ising",
+        "/tmp/adaptiveNet-build/clean-native/cuda/ising",
         "--size",
         "64",
         "--steps",
@@ -151,7 +152,7 @@
         "--kernel",
         "baseline"
       ],
-      "process_wall_ms": 291.8658630005666,
+      "process_wall_ms": 273.2502150029177,
       "stderr": "device: NVIDIA GeForce GTX 1660 sm_75\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -172,29 +173,29 @@
         "state_fnv1a64": "863aed57f7e5179e",
         "warmup": 20,
         "step_wall_ms": [
-          0.993715,
-          0.815477,
-          1.186295,
-          0.803731,
-          0.704935,
-          1.288868,
-          0.946017
+          1.665712,
+          0.997449,
+          1.781897,
+          1.861573,
+          1.76031,
+          1.923818,
+          1.760828
         ],
         "device_timeline_ms": [
-          0.9601920247077942,
-          0.7872959971427917,
-          1.1561599969863892,
-          0.7884799838066101,
-          0.6849279999732971,
-          1.0485759973526,
-          0.8025599718093872
+          0.6287360191345215,
+          0.8520640134811401,
+          0.600383996963501,
+          0.6078400015830994,
+          0.5987840294837952,
+          0.598143994808197,
+          0.5998719930648804
         ]
       }
     },
     {
       "label": "cuda-compact",
       "command": [
-        "/tmp/adaptiveNet-build/cuda/ising",
+        "/tmp/adaptiveNet-build/clean-native/cuda/ising",
         "--size",
         "64",
         "--steps",
@@ -209,7 +210,7 @@
         "--repeats",
         "7"
       ],
-      "process_wall_ms": 318.5482100016088,
+      "process_wall_ms": 271.10592600365635,
       "stderr": "device: NVIDIA GeForce GTX 1660 sm_75\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -230,29 +231,29 @@
         "state_fnv1a64": "863aed57f7e5179e",
         "warmup": 20,
         "step_wall_ms": [
-          0.712691,
-          0.791381,
-          0.701964,
-          3.393638,
-          1.283823,
-          0.743151,
-          0.765474
+          0.728268,
+          1.858593,
+          1.74388,
+          1.781628,
+          1.939329,
+          1.742808,
+          1.726942
         ],
         "device_timeline_ms": [
-          0.6881279945373535,
-          0.7741439938545227,
-          0.6852160096168518,
-          3.35862398147583,
-          0.6000639796257019,
-          0.7251200079917908,
-          0.7506240010261536
+          0.6780160069465637,
+          0.5980160236358643,
+          0.5767679810523987,
+          0.5797439813613892,
+          0.5707200169563293,
+          0.5695040225982666,
+          0.5699520111083984
         ]
       }
     },
     {
       "label": "wgpu-unbatched",
       "command": [
-        "/tmp/adaptiveNet-build/rust/release/ising",
+        "/tmp/adaptiveNet-build/clean-rust/release/ising",
         "--size",
         "64",
         "--steps",
@@ -269,7 +270,7 @@
         "--batch-sweeps",
         "1"
       ],
-      "process_wall_ms": 419.8379309964366,
+      "process_wall_ms": 723.9424329964095,
       "stderr": "adapter: NVIDIA GeForce GTX 1660 (Vulkan, DiscreteGpu)\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -290,13 +291,13 @@
         "state_fnv1a64": "863aed57f7e5179e",
         "warmup": 20,
         "step_wall_ms": [
-          7.639723,
-          5.078191,
-          6.979381,
-          10.364285,
-          10.846796000000001,
-          5.746997,
-          11.309812
+          7.756812,
+          4.361956,
+          12.853064000000002,
+          13.025471,
+          9.155140000000001,
+          11.238142,
+          10.130273
         ],
         "device_timeline_ms": []
       }
@@ -304,7 +305,7 @@
     {
       "label": "wgpu-batched",
       "command": [
-        "/tmp/adaptiveNet-build/rust/release/ising",
+        "/tmp/adaptiveNet-build/clean-rust/release/ising",
         "--size",
         "64",
         "--steps",
@@ -319,7 +320,7 @@
         "--repeats",
         "7"
       ],
-      "process_wall_ms": 420.3295790066477,
+      "process_wall_ms": 369.3309560039779,
       "stderr": "adapter: NVIDIA GeForce GTX 1660 (Vulkan, DiscreteGpu)\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -340,13 +341,13 @@
         "state_fnv1a64": "863aed57f7e5179e",
         "warmup": 20,
         "step_wall_ms": [
-          13.609276999999999,
-          12.888406999999999,
-          9.177802,
-          11.576048,
-          6.808522,
-          6.72935,
-          4.942339
+          11.357403,
+          9.283358999999999,
+          8.204229999999999,
+          10.617684,
+          7.72797,
+          6.362667,
+          6.265592000000001
         ],
         "device_timeline_ms": []
       }
@@ -354,7 +355,7 @@
     {
       "label": "cuda-compact",
       "command": [
-        "/tmp/adaptiveNet-build/cuda/ising",
+        "/tmp/adaptiveNet-build/clean-native/cuda/ising",
         "--size",
         "256",
         "--steps",
@@ -369,7 +370,7 @@
         "--repeats",
         "7"
       ],
-      "process_wall_ms": 274.1188099971623,
+      "process_wall_ms": 276.7782009977964,
       "stderr": "device: NVIDIA GeForce GTX 1660 sm_75\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -390,29 +391,29 @@
         "state_fnv1a64": "82a697bc453c8cb3",
         "warmup": 20,
         "step_wall_ms": [
-          1.259676,
-          1.606237,
-          1.288205,
-          1.083577,
-          1.065753,
-          1.987016,
-          1.938849
+          2.142585,
+          2.293452,
+          2.099758,
+          3.344626,
+          1.178721,
+          2.495433,
+          1.357172
         ],
         "device_timeline_ms": [
-          1.172927975654602,
-          1.515552043914795,
-          1.187391996383667,
-          0.9603520035743713,
-          0.9618239998817444,
-          1.6519039869308472,
-          1.8013759851455688
+          2.0427520275115967,
+          2.2017600536346436,
+          2.008768081665039,
+          3.237152099609375,
+          1.0671679973602295,
+          1.8624639511108398,
+          1.169376015663147
         ]
       }
     },
     {
       "label": "cuda-baseline",
       "command": [
-        "/tmp/adaptiveNet-build/cuda/ising",
+        "/tmp/adaptiveNet-build/clean-native/cuda/ising",
         "--size",
         "256",
         "--steps",
@@ -429,7 +430,7 @@
         "--kernel",
         "baseline"
       ],
-      "process_wall_ms": 323.037732996454,
+      "process_wall_ms": 280.83607200096594,
       "stderr": "device: NVIDIA GeForce GTX 1660 sm_75\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -450,29 +451,29 @@
         "state_fnv1a64": "82a697bc453c8cb3",
         "warmup": 20,
         "step_wall_ms": [
-          1.402417,
-          1.637068,
-          1.543078,
-          1.560481,
-          2.001885,
-          1.410595,
-          1.516124
+          1.42344,
+          2.143167,
+          2.390715,
+          2.570665,
+          2.461741,
+          2.6402,
+          2.758516
         ],
         "device_timeline_ms": [
-          1.3163199424743652,
-          1.5397759675979614,
-          1.447648048400879,
-          1.4387840032577515,
-          1.906272053718567,
-          1.3157440423965454,
-          1.3753600120544434
+          1.3193279504776,
+          1.977120041847229,
+          2.281599998474121,
+          2.4573440551757812,
+          2.333184003829956,
+          2.5439040660858154,
+          2.6749119758605957
         ]
       }
     },
     {
       "label": "wgpu-unbatched",
       "command": [
-        "/tmp/adaptiveNet-build/rust/release/ising",
+        "/tmp/adaptiveNet-build/clean-rust/release/ising",
         "--size",
         "256",
         "--steps",
@@ -489,7 +490,7 @@
         "--batch-sweeps",
         "1"
       ],
-      "process_wall_ms": 476.5593709962559,
+      "process_wall_ms": 402.8613710033824,
       "stderr": "adapter: NVIDIA GeForce GTX 1660 (Vulkan, DiscreteGpu)\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -510,13 +511,13 @@
         "state_fnv1a64": "82a697bc453c8cb3",
         "warmup": 20,
         "step_wall_ms": [
-          18.263084999999997,
-          18.060558,
-          7.119637,
-          4.831089,
-          14.855589,
-          8.54738,
-          11.788177000000001
+          12.648356,
+          9.402423,
+          9.72728,
+          14.345066,
+          13.143080999999999,
+          11.889235999999999,
+          9.134822000000002
         ],
         "device_timeline_ms": []
       }
@@ -524,7 +525,7 @@
     {
       "label": "wgpu-batched",
       "command": [
-        "/tmp/adaptiveNet-build/rust/release/ising",
+        "/tmp/adaptiveNet-build/clean-rust/release/ising",
         "--size",
         "256",
         "--steps",
@@ -539,7 +540,7 @@
         "--repeats",
         "7"
       ],
-      "process_wall_ms": 468.88958400086267,
+      "process_wall_ms": 383.30567500088364,
       "stderr": "adapter: NVIDIA GeForce GTX 1660 (Vulkan, DiscreteGpu)\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -560,13 +561,13 @@
         "state_fnv1a64": "82a697bc453c8cb3",
         "warmup": 20,
         "step_wall_ms": [
-          15.580856,
-          13.187431,
-          12.405892,
-          7.9019889999999995,
-          5.653667,
-          7.827471000000001,
-          7.397360000000001
+          10.845138,
+          11.224832000000001,
+          8.09882,
+          12.058643,
+          10.416283,
+          6.731129,
+          9.962138000000001
         ],
         "device_timeline_ms": []
       }
@@ -574,7 +575,7 @@
     {
       "label": "cuda-baseline",
       "command": [
-        "/tmp/adaptiveNet-build/cuda/ising",
+        "/tmp/adaptiveNet-build/clean-native/cuda/ising",
         "--size",
         "1024",
         "--steps",
@@ -591,7 +592,7 @@
         "--kernel",
         "baseline"
       ],
-      "process_wall_ms": 592.6312130031874,
+      "process_wall_ms": 571.271690998401,
       "stderr": "device: NVIDIA GeForce GTX 1660 sm_75\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -612,29 +613,29 @@
         "state_fnv1a64": "b8c3328991fb32ce",
         "warmup": 20,
         "step_wall_ms": [
-          39.039561,
-          38.810045,
-          38.750561,
-          40.48398,
-          40.911095,
-          43.962049,
-          44.770443
+          41.779149,
+          42.842288,
+          43.010224,
+          40.307543,
+          43.538349,
+          42.53994,
+          43.029364
         ],
         "device_timeline_ms": [
-          38.00534439086914,
-          37.82227325439453,
-          37.77251052856445,
-          39.38060760498047,
-          39.53452682495117,
-          41.703678131103516,
-          43.291969299316406
+          41.03193664550781,
+          42.08464050292969,
+          42.028831481933594,
+          39.603519439697266,
+          42.82646560668945,
+          41.07884979248047,
+          42.127071380615234
         ]
       }
     },
     {
       "label": "cuda-compact",
       "command": [
-        "/tmp/adaptiveNet-build/cuda/ising",
+        "/tmp/adaptiveNet-build/clean-native/cuda/ising",
         "--size",
         "1024",
         "--steps",
@@ -649,7 +650,7 @@
         "--repeats",
         "7"
       ],
-      "process_wall_ms": 554.2639679988497,
+      "process_wall_ms": 565.7647010011715,
       "stderr": "device: NVIDIA GeForce GTX 1660 sm_75\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -670,29 +671,29 @@
         "state_fnv1a64": "b8c3328991fb32ce",
         "warmup": 20,
         "step_wall_ms": [
-          34.112526,
-          41.733386,
-          36.870598,
-          36.214696,
-          36.264749,
-          39.432603,
-          41.732865
+          41.307596,
+          40.236928,
+          41.479183,
+          41.500898,
+          39.696956,
+          42.208272,
+          40.843779
         ],
         "device_timeline_ms": [
-          32.56604766845703,
-          40.33852767944336,
-          35.06732940673828,
-          35.066558837890625,
-          34.76844787597656,
-          38.023902893066406,
-          40.43772888183594
+          40.40409469604492,
+          38.746368408203125,
+          40.32912063598633,
+          40.220191955566406,
+          38.505088806152344,
+          40.289215087890625,
+          39.64976119995117
         ]
       }
     },
     {
       "label": "wgpu-unbatched",
       "command": [
-        "/tmp/adaptiveNet-build/rust/release/ising",
+        "/tmp/adaptiveNet-build/clean-rust/release/ising",
         "--size",
         "1024",
         "--steps",
@@ -709,7 +710,7 @@
         "--batch-sweeps",
         "1"
       ],
-      "process_wall_ms": 832.0146159967408,
+      "process_wall_ms": 800.4858589993091,
       "stderr": "adapter: NVIDIA GeForce GTX 1660 (Vulkan, DiscreteGpu)\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -730,13 +731,13 @@
         "state_fnv1a64": "b8c3328991fb32ce",
         "warmup": 20,
         "step_wall_ms": [
-          36.944024999999996,
-          51.780387999999995,
-          50.423804000000004,
-          43.005068,
-          41.634541,
-          50.276363999999994,
-          52.302541
+          65.42002199999999,
+          65.448535,
+          64.794302,
+          64.979472,
+          63.324685,
+          64.916934,
+          64.991546
         ],
         "device_timeline_ms": []
       }
@@ -744,7 +745,7 @@
     {
       "label": "wgpu-batched",
       "command": [
-        "/tmp/adaptiveNet-build/rust/release/ising",
+        "/tmp/adaptiveNet-build/clean-rust/release/ising",
         "--size",
         "1024",
         "--steps",
@@ -759,7 +760,7 @@
         "--repeats",
         "7"
       ],
-      "process_wall_ms": 750.4111879970878,
+      "process_wall_ms": 765.3460450019338,
       "stderr": "adapter: NVIDIA GeForce GTX 1660 (Vulkan, DiscreteGpu)\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -780,13 +781,13 @@
         "state_fnv1a64": "b8c3328991fb32ce",
         "warmup": 20,
         "step_wall_ms": [
-          50.876419999999996,
-          48.482371,
-          55.348988,
-          54.237885999999996,
-          45.914916,
-          39.121817,
-          50.736399
+          60.235176,
+          56.081474,
+          58.304303000000004,
+          57.150582,
+          59.486057,
+          55.262587,
+          60.348828
         ],
         "device_timeline_ms": []
       }
@@ -794,7 +795,7 @@
     {
       "label": "cuda-compact",
       "command": [
-        "/tmp/adaptiveNet-build/cuda/ising",
+        "/tmp/adaptiveNet-build/clean-native/cuda/ising",
         "--size",
         "2048",
         "--steps",
@@ -809,7 +810,7 @@
         "--repeats",
         "7"
       ],
-      "process_wall_ms": 1384.7299440021743,
+      "process_wall_ms": 1483.4726350018173,
       "stderr": "device: NVIDIA GeForce GTX 1660 sm_75\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -830,29 +831,29 @@
         "state_fnv1a64": "8db09cf72034379f",
         "warmup": 20,
         "step_wall_ms": [
-          150.121169,
-          160.541888,
-          155.684443,
-          149.383849,
-          148.631109,
-          142.913853,
-          135.558325
+          163.14458,
+          164.158896,
+          164.729425,
+          166.934384,
+          165.772343,
+          166.267053,
+          164.03679
         ],
         "device_timeline_ms": [
-          145.44863891601562,
-          154.91436767578125,
-          151.9664306640625,
-          145.95770263671875,
-          143.7608642578125,
-          139.33407592773438,
-          131.7213134765625
+          159.996826171875,
+          161.45449829101562,
+          159.8861083984375,
+          161.6708526611328,
+          159.96937561035156,
+          160.90127563476562,
+          158.87100219726562
         ]
       }
     },
     {
       "label": "cuda-baseline",
       "command": [
-        "/tmp/adaptiveNet-build/cuda/ising",
+        "/tmp/adaptiveNet-build/clean-native/cuda/ising",
         "--size",
         "2048",
         "--steps",
@@ -869,7 +870,7 @@
         "--kernel",
         "baseline"
       ],
-      "process_wall_ms": 1422.2098239988554,
+      "process_wall_ms": 1493.049037999299,
       "stderr": "device: NVIDIA GeForce GTX 1660 sm_75\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -890,29 +891,29 @@
         "state_fnv1a64": "8db09cf72034379f",
         "warmup": 20,
         "step_wall_ms": [
-          154.292621,
-          159.952737,
-          161.149055,
-          144.108956,
-          148.14388,
-          154.187685,
-          151.002689
+          166.045509,
+          166.768555,
+          168.308418,
+          168.558111,
+          169.66577,
+          169.240855,
+          169.642004
         ],
         "device_timeline_ms": [
-          150.51266479492188,
-          155.94125366210938,
-          157.85983276367188,
-          136.6978302001953,
-          142.98541259765625,
-          150.86358642578125,
-          148.06253051757812
+          163.37289428710938,
+          164.1571807861328,
+          164.76931762695312,
+          164.83016967773438,
+          164.57395935058594,
+          166.636474609375,
+          166.0926971435547
         ]
       }
     },
     {
       "label": "wgpu-unbatched",
       "command": [
-        "/tmp/adaptiveNet-build/rust/release/ising",
+        "/tmp/adaptiveNet-build/clean-rust/release/ising",
         "--size",
         "2048",
         "--steps",
@@ -929,7 +930,7 @@
         "--batch-sweeps",
         "1"
       ],
-      "process_wall_ms": 1615.2712689945474,
+      "process_wall_ms": 2006.8476630040095,
       "stderr": "adapter: NVIDIA GeForce GTX 1660 (Vulkan, DiscreteGpu)\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -950,13 +951,13 @@
         "state_fnv1a64": "8db09cf72034379f",
         "warmup": 20,
         "step_wall_ms": [
-          103.83528,
-          149.97101099999998,
-          189.592715,
-          177.48174699999998,
-          186.684407,
-          181.383882,
-          160.701387
+          228.42437900000002,
+          228.85149099999998,
+          228.377813,
+          227.09821,
+          227.831337,
+          225.536138,
+          226.186039
         ],
         "device_timeline_ms": []
       }
@@ -964,7 +965,7 @@
     {
       "label": "wgpu-batched",
       "command": [
-        "/tmp/adaptiveNet-build/rust/release/ising",
+        "/tmp/adaptiveNet-build/clean-rust/release/ising",
         "--size",
         "2048",
         "--steps",
@@ -979,7 +980,7 @@
         "--repeats",
         "7"
       ],
-      "process_wall_ms": 1705.3819319989998,
+      "process_wall_ms": 1913.1208489998244,
       "stderr": "adapter: NVIDIA GeForce GTX 1660 (Vulkan, DiscreteGpu)\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -1000,13 +1001,13 @@
         "state_fnv1a64": "8db09cf72034379f",
         "warmup": 20,
         "step_wall_ms": [
-          166.686676,
-          162.858338,
-          146.18412899999998,
-          154.64358000000001,
-          166.797717,
-          184.790736,
-          191.373638
+          216.93045,
+          220.767036,
+          215.31999499999998,
+          216.00231,
+          215.902146,
+          221.967972,
+          215.153657
         ],
         "device_timeline_ms": []
       }
@@ -1014,7 +1015,7 @@
     {
       "label": "cuda-baseline",
       "command": [
-        "/tmp/adaptiveNet-build/cuda/ising",
+        "/tmp/adaptiveNet-build/clean-native/cuda/ising",
         "--size",
         "4096",
         "--steps",
@@ -1031,7 +1032,7 @@
         "--kernel",
         "baseline"
       ],
-      "process_wall_ms": 5056.712076002441,
+      "process_wall_ms": 5381.380253005773,
       "stderr": "device: NVIDIA GeForce GTX 1660 sm_75\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -1052,29 +1053,29 @@
         "state_fnv1a64": "54b541a463f07ed4",
         "warmup": 20,
         "step_wall_ms": [
-          620.615251,
-          639.893446,
-          653.006681,
-          562.508529,
-          662.691148,
-          675.571068,
-          619.762559
+          697.181093,
+          709.416121,
+          690.914038,
+          695.514718,
+          706.415236,
+          688.588021,
+          693.191879
         ],
         "device_timeline_ms": [
-          606.4773559570312,
-          622.1699829101562,
-          639.4488525390625,
-          545.4487915039062,
-          645.4782104492188,
-          652.2830200195312,
-          604.6510620117188
+          683.10888671875,
+          681.02099609375,
+          677.5259399414062,
+          683.3954467773438,
+          683.5299072265625,
+          674.624267578125,
+          677.1646728515625
         ]
       }
     },
     {
       "label": "cuda-compact",
       "command": [
-        "/tmp/adaptiveNet-build/cuda/ising",
+        "/tmp/adaptiveNet-build/clean-native/cuda/ising",
         "--size",
         "4096",
         "--steps",
@@ -1089,7 +1090,7 @@
         "--repeats",
         "7"
       ],
-      "process_wall_ms": 4845.285754003271,
+      "process_wall_ms": 5063.083535998885,
       "stderr": "device: NVIDIA GeForce GTX 1660 sm_75\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -1110,29 +1111,29 @@
         "state_fnv1a64": "54b541a463f07ed4",
         "warmup": 20,
         "step_wall_ms": [
-          634.502343,
-          577.513003,
-          605.93256,
-          599.036333,
-          622.046289,
-          614.180789,
-          557.043523
+          653.492131,
+          647.320252,
+          654.971294,
+          655.835941,
+          667.580217,
+          648.408292,
+          647.598543
         ],
         "device_timeline_ms": [
-          618.7640380859375,
-          564.3810424804688,
-          587.696533203125,
-          583.4906005859375,
-          607.2974853515625,
-          596.6456298828125,
-          537.7957763671875
+          639.7647705078125,
+          632.7969970703125,
+          639.4752197265625,
+          641.1427612304688,
+          639.8311767578125,
+          635.879150390625,
+          633.23046875
         ]
       }
     },
     {
       "label": "wgpu-unbatched",
       "command": [
-        "/tmp/adaptiveNet-build/rust/release/ising",
+        "/tmp/adaptiveNet-build/clean-rust/release/ising",
         "--size",
         "4096",
         "--steps",
@@ -1149,7 +1150,7 @@
         "--batch-sweeps",
         "1"
       ],
-      "process_wall_ms": 13171.612215002824,
+      "process_wall_ms": 6783.639239001786,
       "stderr": "adapter: NVIDIA GeForce GTX 1660 (Vulkan, DiscreteGpu)\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -1170,13 +1171,13 @@
         "state_fnv1a64": "54b541a463f07ed4",
         "warmup": 20,
         "step_wall_ms": [
-          728.772325,
-          3009.7967670000003,
-          4890.891992,
-          1470.203964,
-          828.348171,
-          708.066251,
-          763.405242
+          875.994282,
+          874.073934,
+          866.506761,
+          869.1929,
+          865.194539,
+          866.367043,
+          875.7723440000001
         ],
         "device_timeline_ms": []
       }
@@ -1184,7 +1185,7 @@
     {
       "label": "wgpu-batched",
       "command": [
-        "/tmp/adaptiveNet-build/rust/release/ising",
+        "/tmp/adaptiveNet-build/clean-rust/release/ising",
         "--size",
         "4096",
         "--steps",
@@ -1199,7 +1200,7 @@
         "--repeats",
         "7"
       ],
-      "process_wall_ms": 5273.57659900008,
+      "process_wall_ms": 6622.821443001158,
       "stderr": "adapter: NVIDIA GeForce GTX 1660 (Vulkan, DiscreteGpu)\n",
       "report": {
         "protocol": "ising-q24-v1",
@@ -1220,13 +1221,13 @@
         "state_fnv1a64": "54b541a463f07ed4",
         "warmup": 20,
         "step_wall_ms": [
-          740.426044,
-          693.8842189999999,
-          653.0978779999999,
-          605.7955870000001,
-          697.162578,
-          522.619316,
-          470.53707299999996
+          856.449342,
+          846.728063,
+          814.678886,
+          856.331808,
+          851.179522,
+          860.775532,
+          849.844338
         ],
         "device_timeline_ms": []
       }
@@ -1237,7 +1238,7 @@
       "nvidia-smi"
     ],
     "returncode": 0,
-    "stdout": "Tue Nov 10 13:50:19 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 615.78.08              KMD Version: 615.78.08     CUDA UMD Version: 13.4     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce GTX 1660        On  |   00000000:01:00.0  On |                  N/A |\n| 59%   58C    P0             58W /  130W |    3209MiB /   6144MiB |     97%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A             652      G   /usr/lib/Xorg                            37MiB |\n|    0   N/A  N/A            1727    C+G   /usr/bin/kwin_wayland                   159MiB |\n|    0   N/A  N/A            1738    C+G   /usr/bin/plasmashell                    237MiB |\n|    0   N/A  N/A            1835      G   /usr/bin/Xwayland                         6MiB |\n|    0   N/A  N/A            2181      G   /usr/lib/firefox/firefox                 59MiB |\n|    0   N/A  N/A            2272      G   /usr/lib/xdg-desktop-portal-kde           2MiB |\n|    0   N/A  N/A            2461    C+G   ...rack-uuid=3190708988185955192        187MiB |\n|    0   N/A  N/A            5213      G   ...rack-uuid=3190708988185955192        145MiB |\n|    0   N/A  N/A           16523      G   ...share/Steam/ubuntu12_32/steam          3MiB |\n|    0   N/A  N/A           16741      G   ./steamwebhelper                         34MiB |\n|    0   N/A  N/A           16770      G   ...am/ubuntu12_64/steamwebhelper        199MiB |\n|    0   N/A  N/A          280487      G   C:\\windows\\system32\\explorer.exe          1MiB |\n|    0   N/A  N/A          280541    C+G   S:\\common\\P5R\\P5R.exe                  1710MiB |\n|    0   N/A  N/A          422797      G   /usr/bin/filelight                       34MiB |\n+-----------------------------------------------------------------------------------------+\n",
+    "stdout": "Tue Nov 10 13:58:54 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 615.78.08              KMD Version: 615.78.08     CUDA UMD Version: 13.4     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce GTX 1660        On  |   00000000:01:00.0  On |                  N/A |\n| 60%   61C    P0             60W /  130W |    3206MiB /   6144MiB |     98%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A             652      G   /usr/lib/Xorg                            37MiB |\n|    0   N/A  N/A            1727    C+G   /usr/bin/kwin_wayland                   159MiB |\n|    0   N/A  N/A            1738    C+G   /usr/bin/plasmashell                    237MiB |\n|    0   N/A  N/A            1835      G   /usr/bin/Xwayland                         6MiB |\n|    0   N/A  N/A            2181      G   /usr/lib/firefox/firefox                 53MiB |\n|    0   N/A  N/A            2272      G   /usr/lib/xdg-desktop-portal-kde           2MiB |\n|    0   N/A  N/A            2461    C+G   ...rack-uuid=3190708988185955192        187MiB |\n|    0   N/A  N/A            5213      G   ...rack-uuid=3190708988185955192        149MiB |\n|    0   N/A  N/A           16523      G   ...share/Steam/ubuntu12_32/steam          3MiB |\n|    0   N/A  N/A           16741      G   ./steamwebhelper                         34MiB |\n|    0   N/A  N/A           16770      G   ...am/ubuntu12_64/steamwebhelper        199MiB |\n|    0   N/A  N/A          280487      G   C:\\windows\\system32\\explorer.exe          1MiB |\n|    0   N/A  N/A          280541    C+G   S:\\common\\P5R\\P5R.exe                  1710MiB |\n|    0   N/A  N/A          422797      G   /usr/bin/filelight                       34MiB |\n+-----------------------------------------------------------------------------------------+\n",
     "stderr": ""
   }
 }

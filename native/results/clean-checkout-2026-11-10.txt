@@ -1,0 +1,54 @@
+Clean-checkout validation, 2026-11-10
+Source: 125472077e56b5b7889f8234ebeebfb3c102e114
+Checkout: git clone --no-hardlinks from the local repository after commit.
+Fresh checkout and fresh build directories; dependency download caches were warm.
+Working tree remained clean after tests/builds.
+
+Web (all exit 0):
+  bun install --frozen-lockfile
+  bun run test           # 12/12 test files PASS
+  bun run typecheck
+  bun run build          # all asset content hashes match baseline
+
+Native (all exit 0):
+  PATH=/tmp/adaptiveNet-build/clippy/bin:/opt/cuda/bin:$PATH \
+    CUDAHOSTCXX=g++-14 CXX=g++-14 \
+    ADAPTIVENET_BUILD_DIR=/tmp/adaptiveNet-build/clean-native \
+    CARGO_TARGET_DIR=/tmp/adaptiveNet-build/clean-rust \
+    bash native/check.sh --gpu
+  PATH=/tmp/adaptiveNet-build/clippy/bin:$PATH \
+    CARGO_TARGET_DIR=/tmp/adaptiveNet-build/clean-rust \
+    cargo clippy --locked --manifest-path native/rust-wgpu/Cargo.toml --all-targets -- -D warnings
+
+Selected native output:
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 33s
+test tests::probability_table_and_random_vectors ... ok
+test tests::shader_is_valid_without_a_gpu ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+    Finished `release` profile [optimized] target(s) in 1m 56s
+PASS exact 2x2 Boltzmann stationarity (Q24 rounding residual <6e-8)
+PASS ising-cpu: 10 complete traces + untraced replay, 34 invalid inputs, warmup/reset/repeats
+PASS ising --cpu: 10 complete traces + untraced replay, 36 invalid inputs, warmup/reset/repeats
+PASS T=1, 5 seeds: mean |m|=0.847266, mean E/N=-1.982227
+PASS T=4, 5 seeds: mean |m|=0.028906, mean E/N=-0.555859
+PASS 256x256, 3 sweeps, seed=1: all final bytes match C++ CPU / CUDA layouts / WGPU
+PASS 1024x1024, 3 sweeps, seed=4294967295: all final bytes match C++ CPU / CUDA layouts / WGPU
+PASS 4096x4096, 3 sweeps, seed=7: all final bytes match C++ CPU / CUDA layouts / WGPU
+PASS exact 2x2 Boltzmann stationarity (Q24 rounding residual <6e-8)
+PASS ising: 10 complete traces + untraced replay, 34 invalid inputs, warmup/reset/repeats
+PASS ising baseline: 10 complete traces + untraced replay, 34 invalid inputs, warmup/reset/repeats
+PASS ising: 10 complete traces + untraced replay, 34 invalid inputs, warmup/reset/repeats
+PASS ising unbatched: 10 complete traces + untraced replay, 36 invalid inputs, warmup/reset/repeats
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 36.86s
+
+Compute Sanitizer on the clean-build binary (instrumented times are NOT benchmarks):
+========= COMPUTE-SANITIZER
+device: NVIDIA GeForce GTX 1660 sm_75
+{"protocol":"ising-q24-v1","backend":"cuda-compact","size":34,"temp":2.27,"steps":7,"seed":1,"cutoffs":[480343,2458293,8388608,14318923,16296873],"magnetization_sum":284,"energy":-1348,"state_fnv1a64":"4369820167b977d9","warmup":0,"step_wall_ms":[3.6017999999999999],"device_timeline_ms":[3.3319680690765381]}
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+device: NVIDIA GeForce GTX 1660 sm_75
+{"protocol":"ising-q24-v1","backend":"cuda-compact","size":34,"temp":2.27,"steps":7,"seed":1,"cutoffs":[480343,2458293,8388608,14318923,16296873],"magnetization_sum":284,"energy":-1348,"state_fnv1a64":"4369820167b977d9","warmup":0,"step_wall_ms":[73.215056000000004],"device_timeline_ms":[72.218818664550781]}
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)

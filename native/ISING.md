@@ -121,8 +121,15 @@ web lab. CUDA/WGPU hardware validation remains an explicit local command.
 The web Ising demo uses a sequential, random-site heat bath, a stateful
 Mulberry32 stream, JS double probabilities, and speed-dependent updates per
 frame. The native model uses ordered checkerboard sweeps and hash-based
-draws. Both represent the same intended equilibrium Hamiltonian, but their
+draws. At the browser UI sizes (32..256), both represent the same intended
+equilibrium Hamiltonian, but their
 finite-time dynamics, RNG streams, time units and trajectories differ.
 **Same seed does not imply the same browser/native trajectory.** The browser
 fidelity tests provide broad phase checks; no browser/native statistical
 agreement study or critical-point accuracy claim is made here.
+
+The browser UI temperature range is 0.05..5; its step function clamps
+programmatic temperatures to at least 0.001. Browser seed zero is remapped
+to one. Its graph builder deduplicates coincident neighbours, whereas native
+size 2 deliberately counts parallel periodic bonds. Size 2 is outside the
+browser UI range and is used only for the explicit native small-system check.
