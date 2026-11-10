@@ -1,6 +1,6 @@
 [package]
 name = "adaptivenet-rust"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 description = "adaptiveNet substrate, Rust + WGPU implementation"
 license = "MIT"
@@ -17,3 +17,6 @@ bytemuck = { version = "1.20", features = ["derive"] }
 [profile.release]
 lto = "thin"
 codegen-units = 1
+
+[dev-dependencies]
+naga = { version = "23", features = ["wgsl-in"] }

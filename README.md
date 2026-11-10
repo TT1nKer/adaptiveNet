@@ -22,7 +22,19 @@ The shape — *units + co-evolving connections* — is what neuromorphic computi
 
 | State | Evidence | Current boundary |
 | --- | --- | --- |
-| Browser lab · 11 demos | Type-checking, production build, live GitHub Pages deployment | Published models presented through a new interface; this repository does not claim new physics |
+| Browser lab · 11 demos | 12 model fidelity test files, type-checking, production build, GitHub Pages deployment | Published models presented through a new interface; this repository does not claim new physics |
+
+## Reproducible GPU Ising
+
+The native project now focuses on one model done carefully: an even periodic
+Ising lattice, CUDA + Rust/WGPU, an independent CPU reference, complete
+half-step state comparisons, strict CLI boundaries, and repeated measurements.
+See the [reproduction guide](native/README.md), [numerical contract](native/ISING.md),
+and [measured validation record](native/VALIDATION.md).
+
+The browser remains a teaching/exploration interface. Its random-site updates
+differ from native checkerboard sweeps; equal seeds do not promise equal
+trajectories. Native GPU hardware coverage is currently GTX 1660 on Linux.
 
 ## Cite
 
@@ -105,6 +117,9 @@ bun install
 
 # dev server with hot reload
 bun run dev   # open http://localhost:8000/
+
+# run all model fidelity tests
+bun run test
 
 # type-check
 bun run typecheck

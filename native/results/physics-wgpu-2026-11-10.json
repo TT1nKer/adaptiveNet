@@ -1,0 +1,295 @@
+{
+  "note": "Fixed-seed endpoint phase sanity only; samples are not confidence intervals or proof of equilibration.",
+  "runs": [
+    {
+      "temperature": 1,
+      "seed": 1,
+      "abs_m": 1.0,
+      "energy_per_spin": -2.0,
+      "report": {
+        "protocol": "ising-q24-v1",
+        "backend": "wgpu-compact",
+        "size": 64,
+        "temp": 1,
+        "steps": 5000,
+        "seed": 1,
+        "cutoffs": [
+          5626,
+          301759,
+          8388608,
+          16475457,
+          16771590
+        ],
+        "magnetization_sum": -4096,
+        "energy": -8192,
+        "state_fnv1a64": "b93a0c83ce3b6325",
+        "warmup": 0,
+        "step_wall_ms": [
+          144.48933399999999
+        ],
+        "device_timeline_ms": []
+      }
+    },
+    {
+      "temperature": 1,
+      "seed": 7,
+      "abs_m": 0.998046875,
+      "energy_per_spin": -1.9921875,
+      "report": {
+        "protocol": "ising-q24-v1",
+        "backend": "wgpu-compact",
+        "size": 64,
+        "temp": 1,
+        "steps": 5000,
+        "seed": 7,
+        "cutoffs": [
+          5626,
+          301759,
+          8388608,
+          16475457,
+          16771590
+        ],
+        "magnetization_sum": 4088,
+        "energy": -8160,
+        "state_fnv1a64": "702100b994643c63",
+        "warmup": 0,
+        "step_wall_ms": [
+          147.676007
+        ],
+        "device_timeline_ms": []
+      }
+    },
+    {
+      "temperature": 1,
+      "seed": 42,
+      "abs_m": 0.2392578125,
+      "energy_per_spin": -1.9228515625,
+      "report": {
+        "protocol": "ising-q24-v1",
+        "backend": "wgpu-compact",
+        "size": 64,
+        "temp": 1,
+        "steps": 5000,
+        "seed": 42,
+        "cutoffs": [
+          5626,
+          301759,
+          8388608,
+          16475457,
+          16771590
+        ],
+        "magnetization_sum": 980,
+        "energy": -7876,
+        "state_fnv1a64": "1652a88d94f04bdd",
+        "warmup": 0,
+        "step_wall_ms": [
+          149.900532
+        ],
+        "device_timeline_ms": []
+      }
+    },
+    {
+      "temperature": 1,
+      "seed": 123,
+      "abs_m": 1.0,
+      "energy_per_spin": -2.0,
+      "report": {
+        "protocol": "ising-q24-v1",
+        "backend": "wgpu-compact",
+        "size": 64,
+        "temp": 1,
+        "steps": 5000,
+        "seed": 123,
+        "cutoffs": [
+          5626,
+          301759,
+          8388608,
+          16475457,
+          16771590
+        ],
+        "magnetization_sum": -4096,
+        "energy": -8192,
+        "state_fnv1a64": "b93a0c83ce3b6325",
+        "warmup": 0,
+        "step_wall_ms": [
+          152.24320999999998
+        ],
+        "device_timeline_ms": []
+      }
+    },
+    {
+      "temperature": 1,
+      "seed": 2026,
+      "abs_m": 0.9990234375,
+      "energy_per_spin": -1.99609375,
+      "report": {
+        "protocol": "ising-q24-v1",
+        "backend": "wgpu-compact",
+        "size": 64,
+        "temp": 1,
+        "steps": 5000,
+        "seed": 2026,
+        "cutoffs": [
+          5626,
+          301759,
+          8388608,
+          16475457,
+          16771590
+        ],
+        "magnetization_sum": -4092,
+        "energy": -8176,
+        "state_fnv1a64": "c564dccd9c43be1d",
+        "warmup": 0,
+        "step_wall_ms": [
+          146.68725899999998
+        ],
+        "device_timeline_ms": []
+      }
+    },
+    {
+      "temperature": 4,
+      "seed": 1,
+      "abs_m": 0.02001953125,
+      "energy_per_spin": -0.5634765625,
+      "report": {
+        "protocol": "ising-q24-v1",
+        "backend": "wgpu-compact",
+        "size": 64,
+        "temp": 4,
+        "steps": 5000,
+        "seed": 1,
+        "cutoffs": [
+          1999893,
+          4512088,
+          8388608,
+          12265128,
+          14777323
+        ],
+        "magnetization_sum": 82,
+        "energy": -2308,
+        "state_fnv1a64": "2c012434a62d6e02",
+        "warmup": 0,
+        "step_wall_ms": [
+          148.053786
+        ],
+        "device_timeline_ms": []
+      }
+    },
+    {
+      "temperature": 4,
+      "seed": 7,
+      "abs_m": 0.01025390625,
+      "energy_per_spin": -0.5615234375,
+      "report": {
+        "protocol": "ising-q24-v1",
+        "backend": "wgpu-compact",
+        "size": 64,
+        "temp": 4,
+        "steps": 5000,
+        "seed": 7,
+        "cutoffs": [
+          1999893,
+          4512088,
+          8388608,
+          12265128,
+          14777323
+        ],
+        "magnetization_sum": -42,
+        "energy": -2300,
+        "state_fnv1a64": "1e1510b234f15784",
+        "warmup": 0,
+        "step_wall_ms": [
+          147.817283
+        ],
+        "device_timeline_ms": []
+      }
+    },
+    {
+      "temperature": 4,
+      "seed": 42,
+      "abs_m": 0.02783203125,
+      "energy_per_spin": -0.5908203125,
+      "report": {
+        "protocol": "ising-q24-v1",
+        "backend": "wgpu-compact",
+        "size": 64,
+        "temp": 4,
+        "steps": 5000,
+        "seed": 42,
+        "cutoffs": [
+          1999893,
+          4512088,
+          8388608,
+          12265128,
+          14777323
+        ],
+        "magnetization_sum": -114,
+        "energy": -2420,
+        "state_fnv1a64": "2a6f5982ad4cda6e",
+        "warmup": 0,
+        "step_wall_ms": [
+          148.395119
+        ],
+        "device_timeline_ms": []
+      }
+    },
+    {
+      "temperature": 4,
+      "seed": 123,
+      "abs_m": 0.0556640625,
+      "energy_per_spin": -0.5556640625,
+      "report": {
+        "protocol": "ising-q24-v1",
+        "backend": "wgpu-compact",
+        "size": 64,
+        "temp": 4,
+        "steps": 5000,
+        "seed": 123,
+        "cutoffs": [
+          1999893,
+          4512088,
+          8388608,
+          12265128,
+          14777323
+        ],
+        "magnetization_sum": 228,
+        "energy": -2276,
+        "state_fnv1a64": "eaae133463fa26a1",
+        "warmup": 0,
+        "step_wall_ms": [
+          144.621761
+        ],
+        "device_timeline_ms": []
+      }
+    },
+    {
+      "temperature": 4,
+      "seed": 2026,
+      "abs_m": 0.03076171875,
+      "energy_per_spin": -0.5078125,
+      "report": {
+        "protocol": "ising-q24-v1",
+        "backend": "wgpu-compact",
+        "size": 64,
+        "temp": 4,
+        "steps": 5000,
+        "seed": 2026,
+        "cutoffs": [
+          1999893,
+          4512088,
+          8388608,
+          12265128,
+          14777323
+        ],
+        "magnetization_sum": -126,
+        "energy": -2080,
+        "state_fnv1a64": "ce91803d5cedb71e",
+        "warmup": 0,
+        "step_wall_ms": [
+          148.517911
+        ],
+        "device_timeline_ms": []
+      }
+    }
+  ]
+}

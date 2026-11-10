@@ -19,6 +19,6 @@ endif()
 add_executable(ising src/main.cu)
 
 target_compile_options(ising PRIVATE
-  $<$<COMPILE_LANGUAGE:CUDA>:-O3 --use_fast_math>
+  $<$<COMPILE_LANGUAGE:CUDA>:-O3>
   $<$<COMPILE_LANGUAGE:CXX>:-O3 -Wall -Wextra>
 )

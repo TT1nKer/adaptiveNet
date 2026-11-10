@@ -1,14 +1,16 @@
 {
   "name": "adaptivenet",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "private": true,
-  "description": "Interactive demos of node–edge dynamical systems.",
+  "description": "Interactive demos of node\u2013edge dynamical systems.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --port 8000",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "bash tests/run-all.sh",
+    "test:native": "bash native/check.sh"
   },
   "devDependencies": {
     "@types/node": "^25.6.0",

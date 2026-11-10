@@ -1,8 +1,14 @@
 .DS_Store
-node_modules/
+node_modules
 dist/
 .vite/
 *.log
 .vscode/
 .idea/
 .bun/
+
+# Project-local native build products
+native/cpp-cuda/build/
+native/rust-wgpu/target/
+native/.build/
+__pycache__/
